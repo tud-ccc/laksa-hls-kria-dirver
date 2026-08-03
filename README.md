@@ -1,4 +1,4 @@
-# laksa
+# laksa-hls-kria-dirver
 
 A generic Linux platform driver for Vitis HLS kernels that expose AXI Lite control registers and one or more `m_axi` data ports. It exposes `/dev/laksa` as a character device and lets userspace manage the full DMA lifecycle — no kernel recompilation needed when switching to a different HLS design.
 
